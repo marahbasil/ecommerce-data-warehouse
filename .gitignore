@@ -1,0 +1,6 @@
+.venv/
+.idea/
+__pycache__/
+data_clean/
+dw/
+outputs/*.db
